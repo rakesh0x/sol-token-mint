@@ -1,0 +1,10 @@
+cargo-features = ["edition2024"]
+
+[package]
+name = "program-mint-sol"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solana-program = "3.0.0"
+spl-token = "9.0.0"
