@@ -1,0 +1,5 @@
+/home/rakesh/Documents/Projects/program-mint-sol/target/debug/build/syn-89fcfe3682501214/build_script_build-89fcfe3682501214: /home/rakesh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-1.0.109/build.rs
+
+/home/rakesh/Documents/Projects/program-mint-sol/target/debug/build/syn-89fcfe3682501214/build_script_build-89fcfe3682501214.d: /home/rakesh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-1.0.109/build.rs
+
+/home/rakesh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-1.0.109/build.rs:

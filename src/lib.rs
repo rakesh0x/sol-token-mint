@@ -25,7 +25,6 @@ pub fn process_execution(
 
     let amount = u64::from_le_bytes(instruction_data.try_into().unwrap());
 
-    msg!("minting tokens ...", amount);
 
     let ix = mint_to(
         token_program.key,
@@ -47,6 +46,6 @@ pub fn process_execution(
     )?;
 
     msg!("Mint successful");
-    Ok(());
+    Ok(())
 }
 
